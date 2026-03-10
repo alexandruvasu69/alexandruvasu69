@@ -15,3 +15,4 @@ I also have solid hands-on experience with Java through personal and academic pr
 - Hobbies: Table Tennis, Cycling, Movies.
 
 If you'd like to get in touch, feel free to reach out to me at [contact@alexandruvasu.dev](mailto:contact@alexandruvasu.dev).
+Also, you can read more about me on [my website](https://alexandruvasu.dev/)
